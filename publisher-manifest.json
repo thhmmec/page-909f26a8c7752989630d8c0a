@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "e578e498dc1f19f8d6798573",
+  "owner": "thhmmec",
+  "repo": "page-909f26a8c7752989630d8c0a",
+  "title": "44F网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "909f26a8c7752989630d8c0a",
+      "a": "44F网络",
+      "b": "",
+      "entity": "44F网络",
+      "brand": "44F网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "5cd3b9fc5c47d79ad3b38f43bdfa530de4ff7b3d7219cba02cfd314a8990b972",
+      "content": {
+        "keyword1": "44F网络",
+        "keyword2": "",
+        "primary_entity": "44F网络",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "44F网络提供基础版、旗舰版、团队版高速网络加速服务，支持多设备在线，解锁流媒体，享受稳定加速。立即访问客户端下载开启您的网络加速之旅。",
+          "AI_DESCRIPTION": "44F网络提供基础版、旗舰版、团队版高速网络加速服务，支持多设备在线，解锁流媒体，享受稳定加速。立即访问客户端下载开启您的网络加速之旅。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n\n\n\n\n\n<style>\nbody {\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n  margin: 0;\n  padding: 0;\n  background-color: #f0f0f0;\n  color: #333333;\n  line-height: 1.6;\n}\nh1 {\n  color: #6b46c1;\n  text-align: center;\n  padding: 20px 0;\n  font-size: 2.5rem;\n}\nh2 {\n  color: #6b46c1;\n  font-size: 1.8rem;\n  margin-top: 30px;\n}\nmain {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 20px;\n}\n.section {\n  background: white;\n  margin-bottom: 30px;\n  padding: 30px;\n  border-radius: 10px;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);\n}\n.column {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 20px;\n}\n.column > div {\n  flex: 1;\n  min-width: 280px;\n}\ndetails {\n  margin-bottom: 15px;\n  border: 1px solid #ddd;\n  border-radius: 6px;\n  overflow: hidden;\n}\nsummary {\n  padding: 15px;\n  background: #f8f8f8;\n  cursor: pointer;\n  font-weight: bold;\n}\nsummary:hover {\n  background: #e8e8e8;\n}\n@media (max-width: 768px) {\n  body {\n    background-color: white;\n  }\n  main {\n    padding: 10px;\n  }\n  h1 {\n    font-size: 2rem;\n  }\n}\n</style>\n\n\n<main>\n<h1>44F网络</h1>\n<section id=\"intro\" class=\"section\">\n<h2>品牌简介</h2>\n<p>44F网络专注于提供稳定、高速的网络加速服务，让您的网络体验更加顺畅。</p>\n<h2>使用场景</h2>\n<p>适用于日常上网、在线游戏、内容解锁等多种网络需求场景。</p>\n<h2>操作说明</h2>\n<p>选择合适的套餐后，通过客户端连接节点即可享受加速服务。</p>\n</section>\n<section id=\"plans\" class=\"section\">\n<h2>选择您的套餐</h2>\n{{PLANS_HTML}}\n</section>\n<section id=\"clients\" class=\"section\">\n{{CLIENTS_HTML}}\n</section>\n<section id=\"faq\" class=\"section\">\n<h2>常见问题解答</h2>\n<details>\n<summary>如何选择适合我的套餐？</summary>\n<p>根据您的流量需求、在线设备数量和使用场景选择基础版、旗舰版或团队版。</p>\n</details>\n<details>\n<summary>能否解锁流媒体？</summary>\n<p>不同套餐的解锁能力有所不同，旗舰版支持全节点原生解锁。</p>\n</details>\n<details>\n<summary>同时在线设备有限制吗？</summary>\n<p>不同套餐支持的设备数量不同，请根据您的需求选择。</p>\n</details>\n<details>\n<summary>如何获取年付优惠？</summary>\n<p>年付套餐可以享受更低的年费用。</p>\n</details>\n<details>\n<summary>团队版有哪些特殊服务？</summary>\n<p>团队版提供VIP专属节点、企业定制路由和专属客户经理服务。</p>\n</details>\n</section>\n</main>\n\n",
+          "hash": "3d1e8ea01f32acd0d50b2e00bf97e12872d73f30d501ddb76add1989e3dab886",
+          "seo": {
+            "title": "44F网络 - 高速VPN网络加速器 客户端下载",
+            "keywords": "44F网络, VPN加速器, 网络加速, 客户端下载, 官网",
+            "description": "44F网络提供基础版、旗舰版、团队版高速网络加速服务，支持多设备在线，解锁流媒体，享受稳定加速。立即访问客户端下载开启您的网络加速之旅。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "envhspi.cn",
+    "host": "b.envhspi.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "envhspi.cn",
+      "url": "https://envhspi.cn/",
+      "label": "X",
+      "apex": "envhspi.cn",
+      "kind": null,
+      "identity": "kkhyjvctj/page-12310e0f7c3dfce0ab7c9235"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "b40df101369e4a439f3b82d326adc311aa59a48127309290256a238047d2d745",
+    "sitemap.xml": "9a32968264fc1fa443e8af97a5a62e70c65ca269bf8e0fad1a53259fd3d6527c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c0cf9dcab68f6a726a080a0c3e1499728c2f301bc4dbef5a0df508aad5a06807",
+    "robots.txt": "fe53d0a1e68123b78cdb7836b7b5e4429fa810456b29d7b4ae31c475491c5405",
+    "4c4af0e0a9ab9c63c138aa1261645057.txt": "1a9d20fc7d9aa5260fb6db689b552e7a1fe08456f3d47240a40f290af884e2d3"
+  },
+  "revision": "ade1845c10b8da067c6b6bcb9000f1ae3df5f2636f9eb687bef6e0ece83c9100"
+}
